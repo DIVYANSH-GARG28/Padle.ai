@@ -19,7 +19,7 @@ Upload any PDF, index it into a vector store, and ask questions in real time wit
 
 ### Hero Section
 <p align="center">
-  <img src="./assets/hero-live.png" alt="padhle.ai Hero Section" width="100%" />
+  <img src="./assets/hero-preview.svg" alt="padhle.ai Hero Section" width="100%" />
 </p>
 
 ### Upload &amp; RAG Workspace
