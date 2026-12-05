@@ -1,0 +1,115 @@
+<div align="center">
+
+# padhle.ai
+
+**Interactive PDF Retrieval-Augmented Generation (RAG) Web Application**
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![WebGL2](https://img.shields.io/badge/WebGL2-990000?style=for-the-badge&logo=webgl&logoColor=white)](https://www.khronos.org/webgl/)
+[![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io/)
+[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://aistudio.google.com/)
+
+Upload any PDF, index it into a vector store, and ask questions in real time with verbatim source references — wrapped in a zero-build, hardware-accelerated WebGL2 interface.
+
+</div>
+
+---
+
+## ✨ Features
+
+- **Zero-Build Frontend**: Pure HTML, CSS, and Vanilla JavaScript — runs directly in any modern browser with no Node/bundler setup required.
+- **Physics-Driven Light / Dark Mode**: A custom SVG pendant lamp in the top-right corner with a **manual pull-rope** featuring damped spring-pendulum physics that switches the entire site and all WebGL shaders between Light and Dark Mode.
+- **Drag & Drop PDF Indexing**: Upload documents (`PDF`, `PNG`, `JPG`) directly to an n8n `POST` webhook (`FormData`) without leaving the page.
+- **Live RAG Q&A Dialog**: Ask questions about your uploaded document and receive formatted Markdown responses (`**bold**`, bullet lists, `` `code` ``) with verbatim **References** from the source PDF.
+- **Interactive WebGL2 Visuals** (adapted from React Bits to Vanilla JS):
+  - **Hero**: `GradientASCII` horizon + `ParticleText` (`padhle.ai`) + `Crosshair` target-locking cursor.
+  - **Navigation**: `GooeyNav` floating pill bar with metaball droplet transitions.
+  - **Workspace**: `WebThreads` interactive weaving strands behind the Upload & Ask AI panels.
+  - **Footer**: `GradientWaves` raymarched 3D waves.
+
+---
+
+## 🏗️ Architecture
+
+```mermaid
+flowchart LR
+    subgraph Frontend ["Frontend (index.html)"]
+        A["Upload Form\n(Name, Email, PDF)"]
+        B["Ask AI Dialog\n(Query Input)"]
+    end
+
+    subgraph n8n ["n8n Cloud Workflow"]
+        W1["Upload PDF Webhook\n(POST)"]
+        L["Default Data Loader\n+ Text Splitter"]
+        E1["Embeddings Google Gemini\n(text-embedding-004)"]
+        VS1[("Simple Vector Store\n(Insert)")]
+        R1["Respond Upload"]
+
+        W2["RAG Query Webhook\n(POST)"]
+        AG["AI Agent\n(Gemini 2.0 Flash)"]
+        VT["Vector Store Tool\n(Retrieve Top-K)"]
+        R2["Respond Query"]
+    end
+
+    A -->|"multipart/form-data"| W1 --> VS1
+    L --> VS1
+    E1 --> VS1
+    VS1 --> R1 -->|"Indexed Confirmation"| A
+
+    B -->|"JSON { query }"| W2 --> AG
+    AG <--> VT <--> VS1
+    AG --> R2 -->|"Formatted Answer + References"| B
+```
+
+---
+
+## 📁 Project Structure
+
+| File | Purpose |
+| :--- | :--- |
+| `index.html` | Main single-page application: Hero, Upload + Ask AI workspace, Footer, Light/Dark physics rope, and n8n webhook integration. |
+| `GradientASCII.js` / `.css` | WebGL2 ASCII-art gradient horizon background for the hero section. |
+| `ParticleText.js` | Interactive canvas particle text renderer for `padhle.ai` with gather intro, pointer repulsion, and click burst. |
+| `Crosshair.js` | Canvas crosshair overlay with coordinate tags, click pulses, and target-lock brackets. |
+| `GooeyNav.js` / `.css` | Fixed floating navigation bar with WebGL2 metaball droplet transitions. |
+| `WebThreads.js` / `.css` | WebGL2 weaving-threads background for the workspace section with hover focus and click surges. |
+| `GradientWaves.js` / `.css` | WebGL2 raymarched 3D wave background for the footer. |
+| `padhle-ai-n8n-workflow.json` | Ready-to-import n8n workflow containing both webhooks, vector store indexing, and Gemini AI Agent. |
+
+---
+
+## 🚀 Setup & Usage
+
+### 1. Import the n8n Workflow
+1. Open your n8n workspace and go to **Workflows → Import from File**.
+2. Select `padhle-ai-n8n-workflow.json`.
+3. Add your free **Google Gemini (PaLM) API** key (from [Google AI Studio](https://aistudio.google.com/apikey)) to:
+   - `Google Gemini Chat Model`
+   - `Google Gemini Chat Model (Tool)`
+   - `Embeddings Google Gemini (Index)`
+   - `Embeddings Google Gemini (Query)`
+4. **Save** and **Activate** the workflow.
+
+### 2. Connect Your Webhook URLs
+In `index.html`, update the two production webhook URLs to match your n8n instance:
+
+```javascript
+const N8N_UPLOAD_WEBHOOK_URL = 'https://your-instance.app.n8n.cloud/webhook/<upload-id>';
+const N8N_QUERY_WEBHOOK_URL = 'https://your-instance.app.n8n.cloud/webhook/<query-id>';
+```
+
+### 3. Run Locally
+Open `index.html` directly in any modern browser (Chrome, Edge, Firefox) or serve it with any static server:
+
+```bash
+npx serve .
+```
+
+---
+
+## 👤 Author & Support
+
+**Divyansh Garg**
+- 📧 Email: [divyansh2282006@gmail.com](mailto:divyansh2282006@gmail.com) *(Feel free to reach out if you need help!)*
+- 💻 GitHub: [@DIVYANSH-GARG28](https://github.com/DIVYANSH-GARG28)
+- 🔗 LinkedIn: [Divyansh Garg](https://www.linkedin.com/in/divyansh-garg-305819271/)
