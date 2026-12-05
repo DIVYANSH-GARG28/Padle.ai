@@ -1,0 +1,59 @@
+<svg width="960" height="440" viewBox="0 0 960 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wbg" x1="0" y1="0" x2="960" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06070a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="440" rx="16" fill="url(#wbg)"/>
+
+  <!-- WebThreads subtle curves -->
+  <path d="M0 240 Q240 160 480 220 T960 200" stroke="#5227FF" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+  <path d="M0 200 Q240 280 480 220 T960 240" stroke="#FF9FFC" stroke-opacity="0.3" stroke-width="1.5" fill="none"/>
+
+  <!-- Left Panel: Upload Document -->
+  <rect x="64" y="42" width="380" height="356" rx="18" fill="rgba(14,17,26,0.9)" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="88" y="64" width="128" height="22" rx="11" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.28)"/>
+  <text x="152" y="79" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="10" font-weight="700">01 • INDEX DOCUMENT</text>
+  <text x="88" y="110" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Upload Document</text>
+  <text x="88" y="130" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Submit your details and PDF to index it for RAG.</text>
+
+  <rect x="88" y="150" width="332" height="36" rx="8" fill="rgba(6,7,10,0.75)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="100" y="172" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Divyansh Garg</text>
+
+  <rect x="88" y="198" width="332" height="36" rx="8" fill="rgba(6,7,10,0.75)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="100" y="220" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">divyansh2282006@gmail.com</text>
+
+  <rect x="88" y="246" width="332" height="72" rx="10" fill="rgba(56,189,248,0.05)" stroke="#38bdf8" stroke-dasharray="5 4"/>
+  <text x="254" y="280" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Drop file here or click to browse</text>
+  <text x="254" y="298" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Supports PDF, PNG, JPG</text>
+
+  <rect x="88" y="334" width="332" height="40" rx="10" fill="url(#btn)"/>
+  <text x="254" y="359" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Upload &amp; Index →</text>
+
+  <!-- Right Panel: Ask AI -->
+  <rect x="468" y="42" width="428" height="356" rx="18" fill="rgba(14,17,26,0.9)" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="492" y="64" width="88" height="22" rx="11" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.28)"/>
+  <text x="536" y="79" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="10" font-weight="700">02 • ASK AI</text>
+  <text x="492" y="110" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Ask padhle.ai</text>
+  <text x="492" y="130" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="12">Query your uploaded PDF and view RAG answers here.</text>
+
+  <rect x="492" y="148" width="380" height="176" rx="10" fill="rgba(6,7,10,0.65)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="640" y="162" width="218" height="32" rx="8" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.16)"/>
+  <text x="652" y="182" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">Summarize the key skills in this PDF</text>
+
+  <rect x="506" y="206" width="310" height="102" rx="8" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.22)"/>
+  <text x="518" y="226" fill="#e0f2fe" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Key Skills:</text>
+  <text x="518" y="244" fill="#e0f2fe" font-family="system-ui, sans-serif" font-size="11">• AI/ML, n8n Automation, WebGL2</text>
+  <text x="518" y="264" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="10" font-weight="700">References:</text>
+  <text x="518" y="280" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="10">• Source: "B.Tech in Computer Science..."</text>
+
+  <rect x="492" y="336" width="296" height="38" rx="8" fill="rgba(6,7,10,0.75)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="506" y="359" fill="#64748b" font-family="system-ui, sans-serif" font-size="12">Ask a question about your PDF...</text>
+  <rect x="798" y="336" width="74" height="38" rx="8" fill="#a5d8ff"/>
+  <text x="835" y="359" text-anchor="middle" fill="#06070a" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Ask</text>
+</svg>

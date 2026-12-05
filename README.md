@@ -15,6 +15,18 @@ Upload any PDF, index it into a vector store, and ask questions in real time wit
 
 ---
 
+## 📸 Preview
+
+<p align="center">
+  <img src="./assets/hero-preview.svg" alt="padhle.ai Hero Section" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/workspace-preview.svg" alt="padhle.ai Upload &amp; RAG Workspace" width="100%" />
+</p>
+
+---
+
 ## ✨ Features
 
 - **Zero-Build Frontend**: Pure HTML, CSS, and Vanilla JavaScript — runs directly in any modern browser with no Node/bundler setup required.
