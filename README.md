@@ -17,12 +17,19 @@ Upload any PDF, index it into a vector store, and ask questions in real time wit
 
 ## 📸 Preview
 
+### Hero Section
 <p align="center">
-  <img src="./assets/hero-preview.svg" alt="padhle.ai Hero Section" width="100%" />
+  <img src="./assets/hero-live.png" alt="padhle.ai Hero Section" width="100%" />
 </p>
 
+### Upload &amp; RAG Workspace
 <p align="center">
-  <img src="./assets/workspace-preview.svg" alt="padhle.ai Upload &amp; RAG Workspace" width="100%" />
+  <img src="./assets/workspace-live.png" alt="padhle.ai Upload &amp; RAG Workspace" width="100%" />
+</p>
+
+### n8n RAG Workflow
+<p align="center">
+  <img src="./assets/n8n-workflow.jpg" alt="padhle.ai n8n RAG Workflow" width="100%" />
 </p>
 
 ---
