@@ -11,6 +11,9 @@
 
 Upload any PDF, index it into a vector store, and ask questions in real time with verbatim source references — wrapped in a zero-build, hardware-accelerated WebGL2 interface.
 
+🔗 **Live Demo (Demo Purpose):** [https://padle-ai.vercel.app/](https://padle-ai.vercel.app/)  
+*(Note: The n8n automation backend might not work when the self-hosted server is offline.)*
+
 </div>
 
 ---
