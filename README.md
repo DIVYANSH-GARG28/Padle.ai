@@ -27,6 +27,11 @@ Upload any PDF, index it into a vector store, and ask questions in real time wit
   <img src="./assets/workspace-live.png" alt="padhle.ai Upload &amp; RAG Workspace" width="100%" />
 </p>
 
+### Live RAG Q&amp;A + Auto-Highlighted PDF Viewer
+<p align="center">
+  <img src="./assets/rag-workspace-live.jpg" alt="padhle.ai Live RAG Q&amp;A with ThoughtLine and Auto-Highlighted PDF Viewer" width="100%" />
+</p>
+
 ### n8n RAG Workflow
 <p align="center">
   <img src="./assets/n8n-workflow.jpg" alt="padhle.ai n8n RAG Workflow" width="100%" />

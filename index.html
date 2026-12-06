@@ -221,9 +221,16 @@
             #upload-form.form-card .field-group {
                 margin-bottom: 0;
             }
+            #upload-form.form-card input[type="text"],
+            #upload-form.form-card input[type="email"] {
+                height: 46px;
+                box-sizing: border-box;
+            }
             #upload-form.form-card .file-dropzone {
-                padding: 10px 14px;
+                padding: 0 14px;
+                height: 46px;
                 min-height: 46px;
+                box-sizing: border-box;
                 flex-direction: row;
                 justify-content: flex-start;
                 gap: 10px;
@@ -1909,6 +1916,8 @@
             if (file) {
                 dropzoneFile.textContent = file.name;
                 fileDropzone.classList.add('has-file');
+                pdfHighlightStatus.textContent = '';
+                ragMessages.innerHTML = `<div class="rag-msg rag-msg--bot">Selected <strong>${file.name}</strong>. Click "Upload &amp; Index" and ask any question below.</div>`;
                 renderPdfPreview(file);
             } else {
                 dropzoneFile.textContent = '';
