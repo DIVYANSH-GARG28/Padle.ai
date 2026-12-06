@@ -38,12 +38,15 @@ Upload any PDF, index it into a vector store, and ask questions in real time wit
 
 - **Zero-Build Frontend**: Pure HTML, CSS, and Vanilla JavaScript — runs directly in any modern browser with no Node/bundler setup required.
 - **Physics-Driven Light / Dark Mode**: A custom SVG pendant lamp in the top-right corner with a **manual pull-rope** featuring damped spring-pendulum physics that switches the entire site and all WebGL shaders between Light and Dark Mode.
-- **Drag & Drop PDF Indexing**: Upload documents (`PDF`, `PNG`, `JPG`) directly to an n8n `POST` webhook (`FormData`) without leaving the page.
-- **Live RAG Q&A Dialog**: Ask questions about your uploaded document and receive formatted Markdown responses (`**bold**`, bullet lists, `` `code` ``) with verbatim **References** from the source PDF.
-- **Interactive WebGL2 Visuals** (adapted from React Bits to Vanilla JS):
+- **Drag & Drop PDF Indexing**: Upload documents (`PDF`, `PNG`, `JPG`) directly to an n8n `POST` webhook (`FormData`) from a sleek horizontal upload bar, with an upload-before-query guard.
+- **Embedded PDF.js Viewer & Auto-Highlighting**: Side-by-side scrollable PDF preview (`03 • Document Viewer`) that automatically highlights the best-matching source cluster in yellow and scrolls it into view when a RAG answer arrives.
+- **Live RAG Q&A Dialog (`PromptBar` + `ThoughtLine`)**:
+  - **PromptBar**: Auto-growing textarea, `+` quick actions, `/` slash commands (`/summarize`, `/explain`, `/key-points`, `/quiz`), and an Effort toggle (`Max` triggers drifting sparks).
+  - **ThoughtLine**: Live shimmering `Thinking…` timer (`0.0s`) with collapsible trace steps that settle into `Thought for X.Xs`.
+- **Interactive WebGL2 & Canvas Visuals** (adapted from React Bits to Vanilla JS):
   - **Hero**: `GradientASCII` horizon + `ParticleText` (`padhle.ai`) + `Crosshair` target-locking cursor.
   - **Navigation**: `GooeyNav` floating pill bar with metaball droplet transitions.
-  - **Workspace**: `WebThreads` interactive weaving strands behind the Upload & Ask AI panels.
+  - **Workspace**: `WebThreads` background + `ElectricBorder` (WebGL2) around glass panels + `StarBorder` on action buttons.
   - **Footer**: `GradientWaves` raymarched 3D waves.
 
 ---
