@@ -68,12 +68,12 @@ flowchart LR
     subgraph n8n ["n8n Cloud Workflow"]
         W1["Upload PDF Webhook\n(POST)"]
         L["Default Data Loader\n+ Text Splitter"]
-        E1["Embeddings Google Gemini\n(text-embedding-004)"]
+        E1["Embeddings Google Gemini\n(text-embedding-001)"]
         VS1[("Simple Vector Store\n(Insert)")]
         R1["Respond Upload"]
 
         W2["RAG Query Webhook\n(POST)"]
-        AG["AI Agent\n(Gemini 2.0 Flash)"]
+        AG["AI Agent\n(Gemini 2.5 Flash)"]
         VT["Vector Store Tool\n(Retrieve Top-K)"]
         R2["Respond Query"]
     end
@@ -87,6 +87,9 @@ flowchart LR
     AG <--> VT <--> VS1
     AG --> R2 -->|"Formatted Answer + References"| B
 ```
+
+> [!NOTE]
+> **Upcoming Scalability Update**: Currently powered by **Gemini 2.5 Flash** + **`text-embedding-001`** on n8n `Simple Vector Store`. Next up, **Qdrant** (with per-user session/namespace isolation) and additional queue/worker tools will be integrated to scale smoothly for 100+ concurrent users.
 
 ---
 

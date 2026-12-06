@@ -2048,7 +2048,9 @@
                 );
             } catch (err) {
                 uploadStatus.className = 'upload-status is-error';
-                uploadStatus.textContent = `Push failed: ${err.message}`;
+                uploadStatus.innerHTML = `<div style="margin-top:8px;padding:10px 14px;border-radius:10px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.35);color:var(--text-main);font-size:0.84rem;line-height:1.45;">
+                    <strong>⚠️ n8n Backend Currently Offline:</strong> This project uses a self-hosted n8n + Gemini RAG workflow (not hosted 24/7). You can still preview your PDF below, or <a href="mailto:divyansh2282006@gmail.com?subject=padhle.ai%20Live%20Demo" style="color:var(--badge-color);font-weight:600;">request a live demo</a>.
+                </div>`;
             } finally {
                 uploadSubmit.disabled = false;
                 uploadSubmit.value = 'Upload & Index →';
@@ -2156,7 +2158,10 @@
                 tl.settle();
                 const errEl = document.createElement('div');
                 errEl.style.marginTop = '8px';
-                errEl.textContent = `Could not reach n8n webhook: ${err.message}`;
+                errEl.innerHTML = `<div style="padding:10px 12px;border-radius:10px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.35);font-size:0.84rem;line-height:1.45;">
+                    <strong>⚠️ n8n Backend Currently Offline</strong><br>
+                    The self-hosted n8n + Gemini RAG server isn't running 24/7 right now. You can still browse your PDF in the Document Viewer, or <a href="mailto:divyansh2282006@gmail.com?subject=padhle.ai%20Live%20Demo" style="color:var(--badge-color);font-weight:600;">contact Divyansh</a> for a live demo.
+                </div>`;
                 thinkingMsg.appendChild(errEl);
             }
         });
